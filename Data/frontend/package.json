@@ -50,7 +50,7 @@
     "autosuggest-highlight": "^3.3.4",
     "axios": "^1.12.2",
     "dayjs": "^1.11.18",
-    "es-toolkit": "^1.39.10",
+    "es-toolkit": "^1.53.1",
     "framer-motion": "^12.23.22",
     "minimal-shared": "^1.1.0",
     "next": "15.5.25",
