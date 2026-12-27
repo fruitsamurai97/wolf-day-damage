@@ -48,7 +48,7 @@
     "@react-three/fiber": "^9.7.0",
     "@types/three": "^0.186.0",
     "autosuggest-highlight": "^3.3.4",
-    "axios": "^1.12.2",
+    "axios": "^1.22.0",
     "dayjs": "^1.11.18",
     "es-toolkit": "^1.39.10",
     "framer-motion": "^12.23.22",
